@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task List</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="body">
+    <main class="main">
+      <h1 class="title">Tasks</h1>
+      <form class="form-add-task" form-add-task>
+        <input
+          class="form-add-task__input"
+          type="text"
+          placeholder="Escribe la tarea..."
+          name="name"
+        />
+        <button class="form-add-task__submit" type="submit">
+          Agregar Tarea
+        </button>
+      </form>
+
+      <div class="task-list" task-list></div>
+      <script src="script.js"></script>
+    </main>
+  </body>
+</html>
